@@ -138,6 +138,7 @@ Selected `hclust_plot` options related to missing values and clustering:
 | `clusteringMethodCols` | `"complete"` | Column linkage method. |
 | `clusterRows` | `true` | Toggle the row (left) dendrogram. |
 | `clusterCols` | `true` | Toggle the column (top) dendrogram. |
+| `title` | `"Hierarchical Clustering"` | Title centered above the heatmap (extra top margin is reserved automatically). Pass your own string, or `null`/`""` to hide it. |
 | `removeMissingBy` | `"none"` | `"row"` or `"col"` drops rows/columns that contain any missing value before clustering. |
 | `minOverlapRatio` | `0` | Require at least this fraction ($q/P$) of jointly observed variables per pair; pairs below it are rejected. `0` reproduces R behavior (only fully unobservable pairs are rejected). |
 

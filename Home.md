@@ -21,6 +21,9 @@ npm install clustjs
 
 ## Pages
 
+- **[Plot Functions & Parameters](Plot-Functions)** — user-friendly reference for every plot
+  function (`pca_plot`, `tsne_plot`, `umap_plot`, `scatter_plot`, `pairs_plot`,
+  `heatmap_plot`, `distance_plot`) with defaults, including the configurable `margin` option.
 - **[Hierarchical Clustering](Hierarchical-Clustering)** — `hclust_plot` and R-style missing-value
   handling (scaling, pairwise distance, clustering).
 
